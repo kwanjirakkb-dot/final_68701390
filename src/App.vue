@@ -20,12 +20,8 @@
           <!-- แสดงเฉพาะเมื่อเข้าสู่ระบบแล้ว -->
           <template v-if="isLoggedIn">  
             
-              <li class="nav-item">
-              <router-link class="nav-link" to="/product_edit">Add Product</router-link>
-            </li>
-            <li class="nav-item">
-              <router-link class="nav-link" to="/emplyee_edit">Add Emplyee</router-link>
-            </li>
+              
+            
             <li class="nav-item">
   <a class="nav-link" href="/report">Report</a>
 </li>
@@ -37,12 +33,14 @@
           <!-- แสดงเฉพาะเมื่อยังไม่ได้เข้าสู่ระบบ -->
           <template v-else>
             <li class="nav-item">
-              <router-link class="nav-link" to="/product_edit">Menu</router-link>
+              <router-link class="nav-link" to="/product_edit">Product</router-link>
             </li>
             <li class="nav-item">
               <router-link class="nav-link" to="/login">Login</router-link>
             </li>
-          
+          <li class="nav-item">
+              <router-link class="nav-link" to="/emplyee_edit">Add Emplyee</router-link>
+            </li>
           </template>
 
         </ul>
